@@ -9,19 +9,6 @@ Zero-migration Filament v5 image annotation form field and infolist entry suppor
 
 ## Installation
 
-This package is published as a private GitHub repository. Register it as a VCS repository, then require it:
-
-```json
-{
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "git@github.com:siddiqar/filament-image-annotation.git"
-        }
-    ]
-}
-```
-
 ```bash
 composer require siddiqar/filament-image-annotation
 ```
