@@ -1,0 +1,46 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'tools' => [
+        'select' => 'Select',
+        'pin' => 'Pin',
+        'rectangle' => 'Rectangle',
+        'polygon' => 'Polygon',
+        'undo' => 'Undo',
+        'redo' => 'Redo',
+        'delete' => 'Delete',
+        'clear' => 'Clear all',
+        'finish_polygon' => 'Finish polygon',
+        'manual_add' => '+ Add manual',
+        'auto_annotate' => 'Auto annotate',
+        'photo_ai' => 'Photo + AI',
+        'dictate_ai' => 'Map AI',
+        'voice_record' => 'Voice dictation',
+        'dictation_placeholder' => 'e.g. front right bumper 5 cm scratch',
+        'hint_rectangle' => 'Click and drag on the image to draw a rectangle.',
+        'hint_polygon' => 'Click corners to draw a polygon (at least 3 points), then click the first point, double-click, or press Finish polygon.',
+        'rectangle_too_small' => 'Rectangle too small. Click and drag on the image to draw a box.',
+    ],
+    'panels' => [
+        'labels' => 'Labels',
+        'label_details' => 'Label details',
+        'locked_items' => 'Locked / baseline',
+        'no_annotations' => 'No annotations yet.',
+        'label' => 'Label',
+        'color' => 'Color',
+        'entity' => 'Linked record',
+        'search_entity' => 'Search record...',
+        'unlink' => 'Unlink',
+        'create_entity' => 'Create :label',
+        'save' => 'Save',
+        'cancel' => 'Cancel',
+        'edit' => 'Edit',
+        'remove' => 'Remove',
+        'accept' => 'Accept',
+        'ai_suggested' => 'AI suggestion',
+        'locked' => 'Locked',
+        'duplicate_error' => 'This combination is already recorded.',
+    ],
+];

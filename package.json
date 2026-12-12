@@ -1,0 +1,13 @@
+{
+    "$schema": "https://www.schemastore.org/package.json",
+    "name": "@siddiqar/filament-image-annotation",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite"
+    },
+    "devDependencies": {
+        "vite": "^8.4.0"
+    }
+}

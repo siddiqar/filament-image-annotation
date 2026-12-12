@@ -1,0 +1,46 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'tools' => [
+        'select' => 'Pilih',
+        'pin' => 'Titik',
+        'rectangle' => 'Kotak',
+        'polygon' => 'Poligon',
+        'undo' => 'Urungkan',
+        'redo' => 'Ulangi',
+        'delete' => 'Hapus',
+        'clear' => 'Hapus semua',
+        'finish_polygon' => 'Selesai poligon',
+        'manual_add' => '+ Tambah manual',
+        'auto_annotate' => 'Deteksi AI',
+        'photo_ai' => 'Foto + AI',
+        'dictate_ai' => 'Petakan AI',
+        'voice_record' => 'Rekam suara',
+        'dictation_placeholder' => 'Contoh: bumper depan kanan ada baret 5 cm',
+        'hint_rectangle' => 'Klik dan seret pada gambar untuk menggambar kotak area.',
+        'hint_polygon' => 'Ketuk sudut-sudut area (minimal 3 titik), lalu ketuk titik pertama, klik ganda, atau tekan Selesai poligon.',
+        'rectangle_too_small' => 'Kotak terlalu kecil. Klik lalu seret pada gambar untuk membuat kotak.',
+    ],
+    'panels' => [
+        'labels' => 'Daftar label',
+        'label_details' => 'Detail anotasi',
+        'locked_items' => 'Pra-ada (terkunci)',
+        'no_annotations' => 'Belum ada anotasi.',
+        'label' => 'Label',
+        'color' => 'Warna',
+        'entity' => 'Tautan data',
+        'search_entity' => 'Cari data...',
+        'unlink' => 'Lepas tautan',
+        'create_entity' => 'Buat :label',
+        'save' => 'Simpan',
+        'cancel' => 'Batal',
+        'edit' => 'Ubah',
+        'remove' => 'Hapus',
+        'accept' => 'Terima',
+        'ai_suggested' => 'Saran AI',
+        'locked' => 'Terkunci',
+        'duplicate_error' => 'Kombinasi bagian, sisi, dan jenis ini sudah tercatat.',
+    ],
+];
